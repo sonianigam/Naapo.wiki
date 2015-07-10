@@ -12,6 +12,8 @@ I expect Naapo will target people ages 20-40 with busy, dynamic lives and that e
 ## Experience
 I expect my user to have a bit of down time and are swapping through their applications out of interest.  He/she is curious to see how they have been spending time lately, so they open Naapo.  When they open the app, I expect they first go check their progress on each goal, and feel accomplished if they are doing well.  Moreover, for especially key locations I expect the user to go to the daily comparison, and see their time distribution over the course of the week- increasing self awareness.  As this process continues, it may inspire new locations of interest/goals, and in turn the user will go to the Main Screen and set them.  I want the users to gain a sense of self awareness, and accomplishment as they use Naapo to track their time usage and help achieve goals.
 
+## Technical
+
 ### External Services
 Apple's Geofencing API: Core Location Framework
 I also need to look and see if there are any useful graphic generating API's. This would be used to generate bar graphs of the user's time at each specific location on a weekly and daily basis.
@@ -27,7 +29,6 @@ I also need to look and see if there are any useful graphic generating API's. Th
 ### Views/View Controllers/Classes
 ### Data Models
 
-## Technical
 ## MVP Milestones
 
 This is the part I need help on because I'm not sure what timeline I should be operating under!
