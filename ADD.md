@@ -37,8 +37,16 @@ graphic generating API's: This would be used to generate bar graphs of the user'
 
 Classes
 
-- User: whenever a user signs up
-- keyLocation: whenever a user sets a new key location, somewhat like a "post"
+- User: stores account info whenever a user signs up
+     - username
+     - password
+     - email
+     - authData
+
+- keyLocation: stores new key location set by the user, somewhat like a "post"
+     - user
+     - location
+     - goal
 
 ## MVP Milestones
 
