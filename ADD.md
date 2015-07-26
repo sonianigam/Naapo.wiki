@@ -46,7 +46,7 @@ Classes
 - keyLocation: stores new key location set by the user, somewhat like a "post"
      - user
      - location
-     - goal
+     - goal (bool)
 
 ## MVP Milestones
 
