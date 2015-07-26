@@ -37,9 +37,8 @@ graphic generating API's: This would be used to generate bar graphs of the user'
 
 Classes
 
--User: whenever a user signs up
-
--keyLocation: whenever a user sets a new key location, somewhat like a "post"
+- User: whenever a user signs up
+- keyLocation: whenever a user sets a new key location, somewhat like a "post"
 
 ## MVP Milestones
 
