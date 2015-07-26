@@ -2,7 +2,7 @@ Welcome to the Naapo wiki!
 
 ## Objective
 
-Naapo (name to be changed) is an app that allows the user to choose several key locations and track the number of hours spent at each given location.  The user will be given the option to set goals (ie. 10 hours at Palo Alto YMCA by next Thursday), or merely just track the location for fun.
+Naapo (name to be changed) is an app that allows the user to choose several key locations and track the number of hours spent at each given location.  The user will be given the option to set goals (ie. 10 hours at Palo Alto YMCA by next Thursday), or merely just track the location for fun.  The user is motivated to use the app to become aware of how they spend their time, and optimize their time spent by achieving set goals. 
 
 
 ## Audience
@@ -12,11 +12,17 @@ I expect Naapo will target people ages 20-40 with busy, dynamic lives and that e
 ## Experience
 I expect my user to have a bit of down time and are swapping through their applications out of interest.  He/she is curious to see how they have been spending time lately, so they open Naapo.  When they open the app, I expect they first go check their progress on each goal, and feel accomplished if they are doing well.  Moreover, for especially key locations I expect the user to go to the daily comparison, and see their time distribution over the course of the week- increasing self awareness.  As this process continues, it may inspire new locations of interest/goals, and in turn the user will go to the Main Screen and set them.  I want the users to gain a sense of self awareness, and accomplishment as they use Naapo to track their time usage and help achieve goals.
 
+Initial setup:  Out of curiosity, and desire to increase self awareness/time optimization, the user will download this app.  After doing so, they will be directed to the login screen where they can choose to use Facebook or set up an account with an email address.  After logging in, the user will be directed to the Home screen where they will be encouraged to add locations.
+
 ## Technical
 
 ### External Services
 Apple's Geofencing API: Core Location Framework
-I also need to look and see if there are any useful graphic generating API's. This would be used to generate bar graphs of the user's time at each specific location on a weekly and daily basis.
+Realm (local storage of hours)
+Parse (account storage)
+
+Later Version:
+graphic generating API's: This would be used to generate bar graphs of the user's time at each specific location on a weekly and daily basis (will be done on a later version, MVP will leverage table view).
 
 ### Screens
 1. Login Screen: once logged in via email or FB this will transition to the Main Screen
@@ -28,7 +34,17 @@ I also need to look and see if there are any useful graphic generating API's. Th
 
 ### Views/View Controllers/Classes
 ### Data Models
+Classes
+-User: whenever a user signs up
+-keyLocation: whenever a user sets a new key location, somewhat like a "post"
 
 ## MVP Milestones
 
-This is the part I need help on because I'm not sure what timeline I should be operating under!
+Week 1: 
+- login page
+- home table view page
+- flow framework: set up goal summary page, new location page
+Week 2:
+- incorporate core location into new location page
+Week 3:
+- incorporate content into goal summary page 
