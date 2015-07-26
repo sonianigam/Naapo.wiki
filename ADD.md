@@ -19,7 +19,7 @@ Initial setup:  Out of curiosity, and desire to increase self awareness/time opt
 ### External Services
 Apple's Geofencing API: Core Location Framework
 
-Realm (local storage of hours)
+Realm (local storage for hours spent/location)
 
 Parse (account storage)
 
