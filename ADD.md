@@ -44,7 +44,9 @@ Week 1:
 - login page
 - home table view page
 - flow framework: set up goal summary page, new location page
+
 Week 2:
 - incorporate core location into new location page
+
 Week 3:
 - incorporate content into goal summary page 
